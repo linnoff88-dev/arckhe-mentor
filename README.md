@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Mentor-Especialista](guia/assets/banner.jpg)](https://inematds.github.io/mentor-especialista/guia/)
+[![Mentor-Especialista](guia/assets/banner.jpg)](https://https://linnoff88-dev.github.io/arckhe-mentor-especialista/guia/)
 
 **Kit pronto para transformar o método de um especialista num mentor dentro do Claude Code.**
 O mentor ensina construindo junto, revisa antes da entrega e só diz "funciona" depois de rodar.
@@ -11,7 +11,7 @@ O mentor ensina construindo junto, revisa antes da entrega e só diz "funciona" 
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/mentor-especialista/guia/**
+Guia completo (landing + passo a passo): **https://https://linnoff88-dev.github.io/arckhe-mentor-especialista/guia/**
 
 ## Por que existe
 
