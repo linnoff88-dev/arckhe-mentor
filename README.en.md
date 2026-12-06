@@ -11,7 +11,7 @@ The mentor teaches by building together with you, reviews before delivering, and
 
 ## 📖 User guide
 
-Full guide (landing page + step by step): **https://https://linnoff88-dev.github.io/arckhe-mentor-especialista/guia/en/**
+Full guide (landing page + step by step): **https://https://linnoff88-dev.github.io/arckhe-mentor-especialista/guia/en/
 
 ## Why it exists
 
@@ -131,4 +131,4 @@ python3 -m pytest -q tests     # → 81 passed
 
 ## License
 
-MIT. Made by the [ARCKHÉ.AI](https://linnoff88-dev.github.io/arckhe-ai) community.
+MIT. Made by the [ARCKHÉ.AI](https://linnoff88-dev.github.io/arckhe-ai/) community.

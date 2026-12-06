@@ -11,7 +11,7 @@ El mentor enseña construyendo contigo, revisa antes de entregar y solo dice "fu
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://https://linnoff88-dev.github.io/arckhe-mentor-especialista/guia/es/**
+Guía completa (landing + paso a paso): **https://https://linnoff88-dev.github.io/arckhe-mentor-especialista/guia/es/
 
 ## Por qué existe
 
@@ -131,4 +131,4 @@ python3 -m pytest -q tests     # → 81 passed
 
 ## Licencia
 
-MIT. Hecho por la comunidad [ARCKHÉ.AI](https://linnoff88-dev.github.io/arckhe-ai).
+MIT. Hecho por la comunidad [ARCKHÉ.AI](https://linnoff88-dev.github.io/arckhe-ai/).
